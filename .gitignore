@@ -1,0 +1,4 @@
+# Python 运行时自动生成的缓存，不需要提交
+__pycache__/
+*.pyc
+.pytest_cache/
